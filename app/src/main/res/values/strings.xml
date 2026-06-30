@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Its Travel App</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Its Travel Time</string>
+    <string name="nav_header_subtitle">travel@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_train">By Train</string>
+    <string name="menu_bus">By Bus</string>
+    <string name="menu_plane">By Airplane</string>
+</resources>
