@@ -52,8 +52,6 @@ public class MainActivity extends AppCompatActivity {
                 txtContent.setText("Apalagi kalau naik pesawat");
                 toolbar.setTitle("By Airplane");
             }
-
-            // Tutup drawer setelah diklik
             drawerLayout.closeDrawers();
             return true;
         });
